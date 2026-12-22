@@ -35,7 +35,7 @@ Top-ranked opening per time control, all ratings combined:
 | Rapid | Scotch Game (+3.0, 44,366) | East Indian Defense (+4.4, 1,281) |
 | Classical | Queen's Gambit (+5.0, 2,470) | French Defense (+3.0, 4,069) |
 
-![Edge of the 16 most-played openings in bullet, blitz and rapid](lichess_out/chart_heatmap.png)
+![Edge of the 16 most-played openings in bullet, blitz and rapid](../lichess_out/chart_heatmap.png)
 
 Rank correlation of opening edge (Spearman, 73 openings):
 
